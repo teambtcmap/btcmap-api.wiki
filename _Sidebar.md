@@ -1,0 +1,1 @@
+[Home](https://github.com/teambtcmap/btcmap-api/wiki)
