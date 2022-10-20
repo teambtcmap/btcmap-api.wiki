@@ -1,5 +1,3 @@
-# Elements
-
 ## Endpoint
 [https://api.btcmap.org/v2/elements](https://api.btcmap.org/v2/elements)
 
